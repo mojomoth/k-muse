@@ -1,0 +1,5 @@
+name: "k_muse"
+title: "k-muse 한국 서비스"
+description: "Muse 기본 브라우저로 코레일·캐치테이블의 내 예약을 모으고, 쿠팡에서 아직 안 온 배송과 정부24에서 신청한 민원의 진행 상태를 확인한다. 날씨·지하철·실거래가·KTX 시간표·택배 조회와 한국 사이트 로그인·검색·예매 요청에도 쓴다."
+category: "Korea"
+include_in_prompt: true
